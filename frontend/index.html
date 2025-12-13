@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Music Intelligence Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Music Intelligence Web Demo</h1>
+  <div class="card">
+    <h2>1) Upload & Analyze</h2>
+    <input id="fileInput" type="file" accept="audio/*" />
+    <button id="uploadBtn">Upload & Analyze</button>
+    <pre id="analysis"></pre>
+  </div>
+
+  <div class="card">
+    <h2>2) Search Artist (iTunes)</h2>
+    <input id="artistQuery" placeholder="Artist or song name" />
+    <button id="searchBtn">Search</button>
+    <ul id="searchResults"></ul>
+  </div>
+
+  <div class="card">
+    <h2>3) DJ Mix (upload 2 files)</h2>
+    <input id="file1" type="file" accept="audio/*" />
+    <input id="file2" type="file" accept="audio/*" />
+    <button id="mixBtn">Create DJ Mix</button>
+    <audio id="mixPlayer" controls></audio>
+  </div>
+
+  <div class="card">
+    <h2>4) Moodboard (3-5 files)</h2>
+    <input id="moodFiles" type="file" accept="audio/*" multiple />
+    <button id="moodBtn">Create Moodboard</button>
+    <pre id="moodOut"></pre>
+  </div>
+
+<script src="app.js"></script>
+</body>
+</html>
