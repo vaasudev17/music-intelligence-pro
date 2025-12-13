@@ -1,4 +1,124 @@
-body{font-family:Arial;padding:20px;background:#f4f6f8}
-.card{background:white;padding:15px;margin:15px 0;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,0.06)}
-img{height:48px;margin-right:8px;vertical-align:middle}
-pre{background:#eef;padding:10px;border-radius:6px;overflow:auto}
+/* GLOBAL FUTURISTIC VARIABLES */
+:root {
+    --bg: #0f0f1b;
+    --card: rgba(255,255,255,0.08);
+    --border-glow: rgba(120, 80, 255, 0.7);
+    --button: linear-gradient(135deg, #6a5cff, #9a3cff);
+    --text: #e5e5ff;
+    --accent: #8a6bff;
+    --radius: 18px;
+    --shadow: 0 0 25px rgba(120, 60, 255, 0.4);
+}
+
+/* BODY STYLE */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top, #1a1a2b, #07070f);
+    color: var(--text);
+    margin: 0;
+    padding: 0;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    padding: 40px 10px;
+}
+.header h1 {
+    font-size: 40px;
+    color: white;
+    text-shadow: 0px 0px 20px var(--accent);
+}
+.subtitle {
+    opacity: 0.7;
+    font-size: 18px;
+}
+
+/* LAYOUT */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* CARDS */
+.card {
+    padding: 25px;
+    margin: 30px 0;
+    border-radius: var(--radius);
+}
+
+.glass {
+    background: var(--card);
+    backdrop-filter: blur(15px);
+    border: 1px solid var(--border-glow);
+    box-shadow: var(--shadow);
+}
+
+/* BUTTON */
+.btn {
+    background: var(--button);
+    padding: 12px 18px;
+    border: none;
+    border-radius: var(--radius);
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+    font-weight: bold;
+}
+.btn:hover {
+    box-shadow: 0 0 20px var(--border-glow);
+    transform: translateY(-2px);
+}
+
+/* OUTPUT BOX */
+.output {
+    background: rgba(255,255,255,0.05);
+    padding: 10px;
+    font-size: 14px;
+    border-radius: var(--radius);
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+/* PLAYLIST */
+.playlist {
+    list-style: none;
+    padding: 0;
+}
+.playlist li {
+    background: rgba(255,255,255,0.05);
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: var(--radius);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: 0.3s;
+}
+.playlist li:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 12px rgba(180, 120, 255, 0.5);
+}
+
+/* THUMBNAILS */
+.playlist img {
+    width: 60px;
+    border-radius: 10px;
+}
+
+/* MOODBOARD */
+.moodboard {
+    margin-top: 15px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 12px;
+}
+.mood-tile {
+    height: 120px;
+    border-radius: var(--radius);
+    background-size: cover;
+    background-position: center;
+    box-shadow: var(--shadow);
+}

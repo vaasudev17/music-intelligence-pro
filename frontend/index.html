@@ -1,41 +1,63 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <title>Music Intelligence Demo</title>
-  <link rel="stylesheet" href="styles.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Music Intelligence</title>
+    <link rel="stylesheet" href="styles.css" />
 </head>
+
 <body>
-  <h1>Music Intelligence Web Demo</h1>
-  <div class="card">
-    <h2>1) Upload & Analyze</h2>
-    <input id="fileInput" type="file" accept="audio/*" />
-    <button id="uploadBtn">Upload & Analyze</button>
-    <pre id="analysis"></pre>
-  </div>
+    <div class="header">
+        <h1>AI Music Intelligence</h1>
+        <p class="subtitle">Analyze • Discover • Mix • Create</p>
+    </div>
 
-  <div class="card">
-    <h2>2) Search Artist (iTunes)</h2>
-    <input id="artistQuery" placeholder="Artist or song name" />
-    <button id="searchBtn">Search</button>
-    <ul id="searchResults"></ul>
-  </div>
+    <div class="container">
 
-  <div class="card">
-    <h2>3) DJ Mix (upload 2 files)</h2>
-    <input id="file1" type="file" accept="audio/*" />
-    <input id="file2" type="file" accept="audio/*" />
-    <button id="mixBtn">Create DJ Mix</button>
-    <audio id="mixPlayer" controls></audio>
-  </div>
+        <!-- UPLOAD & ANALYZE -->
+        <div class="card glass">
+            <h2>🔍 Upload & Analyze</h2>
+            <input id="fileInput" type="file" accept="audio/*">
+            <button id="uploadBtn" class="btn">Analyze Song</button>
+            <pre id="analysis" class="output"></pre>
 
-  <div class="card">
-    <h2>4) Moodboard (3-5 files)</h2>
-    <input id="moodFiles" type="file" accept="audio/*" multiple />
-    <button id="moodBtn">Create Moodboard</button>
-    <pre id="moodOut"></pre>
-  </div>
+            <h3>🎧 Playlist Based on Your Song</h3>
+            <ul id="searchResults" class="playlist"></ul>
+        </div>
 
-<script src="app.js"></script>
+        <!-- SEARCH ARTIST -->
+        <div class="card glass">
+            <h2>🔎 Search Artist (iTunes)</h2>
+            <input id="artistQuery" type="text" placeholder="Enter artist name">
+            <button id="searchBtn" class="btn">Search</button>
+            <ul id="artistResults" class="playlist"></ul>
+        </div>
+
+        <!-- DJ MIX -->
+        <div class="card glass">
+            <h2>🎚️ DJ Mix (Upload 2 Files)</h2>
+            <div class="dual-upload">
+                <input id="file1" type="file" accept="audio/*">
+                <input id="file2" type="file" accept="audio/*">
+            </div>
+            <button id="mixBtn" class="btn">Create DJ Mix</button>
+            <audio id="mixPlayer" controls></audio>
+        </div>
+
+        <!-- MOODBOARD -->
+        <div class="card glass">
+            <h2>🎨 AI Moodboard Generator</h2>
+            <p class="hint">Creates a vibe board (colors • textures • visuals) from your music</p>
+
+            <input id="moodFiles" type="file" accept="audio/*" multiple>
+            <button id="moodBtn" class="btn">Generate Moodboard</button>
+
+            <div id="moodboard" class="moodboard"></div>
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
 </body>
 </html>
